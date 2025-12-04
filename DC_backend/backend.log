@@ -1,0 +1,6 @@
+[2024-01-15 10:30:15] INFO: Starting Cipher Hunt Backend Server
+[2024-01-15 10:30:15] INFO: Database connection established
+[2024-01-15 10:30:15] INFO: WebSocket server initialized
+[2024-01-15 10:30:15] INFO: Server running on http://0.0.0.0:8000
+[2024-01-15 10:30:16] INFO: Health check endpoint available at /health
+[2024-01-15 10:30:16] INFO: API documentation available at /docs

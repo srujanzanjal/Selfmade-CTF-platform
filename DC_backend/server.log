@@ -1,0 +1,6 @@
+[2024-01-15 10:30:15] INFO: FastAPI application started
+[2024-01-15 10:30:15] INFO: CORS middleware configured
+[2024-01-15 10:30:15] INFO: Authentication middleware loaded
+[2024-01-15 10:30:15] INFO: Rate limiter initialized
+[2024-01-15 10:30:15] INFO: All routes registered successfully
+
